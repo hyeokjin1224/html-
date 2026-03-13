@@ -1,0 +1,16 @@
+body {
+    background-color: blue;
+    padding: 50px;
+}
+
+h1 {
+    color: darkgreen;
+}
+
+img {
+    width: 200px;
+}
+
+ul {
+    text-align:left;
+}
